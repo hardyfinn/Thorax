@@ -9,15 +9,20 @@
   "authorUrl": "",
   "pluginUrl": "",
   "manualUrl": "",
-  "sourceUrl": "https://github.com/hardyfinn/Thorax",
   "donateUrl": "",
   "changelogUrl": "",
   "modules": [
     {
       "slug": "Thorax",
       "name": "Thorax",
-      "description": "8-track algorithmic sequencer in the spirit of the Torso T-1, with every control on its own labelled knob: euclidean pulses, repeats with pace, accents and grooves, chords and arps, phrases, scales",
-      "tags": ["Sequencer", "Clock generator", "Polyphonic", "Random"]
+      "description": "[Sequencer] 8-track algorithmic sequencer in the spirit of the Torso T-1, with every control on its own labelled knob: euclidean pulses, repeats with pace, accents and grooves, chords and arps, phrases, scales",
+      "tags": [
+        "Sequencer",
+        "Hardware clone",
+        "Clock generator",
+        "Polyphonic",
+        "Random"
+      ]
     }
   ]
 }
